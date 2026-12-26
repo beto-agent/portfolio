@@ -25,6 +25,24 @@ Selected work — from production systems to personal automation.
 
 ---
 
+## Un Libro en 10 Minutos — AI-Assisted Book Summary Channel (Dec 2026 – Present)
+
+Spanish-language YouTube channel (@UnLibroEn10Min) publishing book summaries
+produced with an AI-assisted workflow: source preparation and prompts by my
+personal agent, generation in NotebookLM, human editing and publishing.
+Two long videos + two Shorts per week; first videos published Dec 13 and 20, 2026.
+
+---
+
+## YouTube Transcription Pipeline (2026 – Present)
+
+Automated daily pipeline that turns a YouTube playlist into a searchable
+knowledge base: playlist as intake queue, transcription, verdict
+(watch full / partial / skip), SQLite store, and a Notion board.
+161 videos processed as of Dec 25, 2026, with no manual capture.
+
+---
+
 ## Hermes v4 — Personal Automation System
 *Personal / Infrastructure*
 
